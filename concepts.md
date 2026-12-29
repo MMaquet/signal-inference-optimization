@@ -129,7 +129,7 @@ A non-stabilized reconstruction does not constitute a level of reconstruction fi
 
 - **Probabilistic compression** — transformation of information into statistical representations with inherent loss. Operates as a filter that retains statistically dominant regularities and eliminates the rest, regardless of quality or intent.
 
-- **Fragmentary autonomy** — independent reconstruction of partial signals without global coherence guarantees. The fragment is the unit of meaning for LLMs; the document is the unit of meaning for humans.
+- **Fragmentary reconstruction** — independent reconstruction of partial signals without global coherence guarantees. The fragment is the unit of meaning for LLMs; the document is the unit of meaning for humans.
 
 - **Probabilistic reconstruction** — generation of meaning from compressed distributions rather than direct retrieval. Reconstruction is inference, not description. It produces the most probable version, not the most accurate version.
 
@@ -197,7 +197,7 @@ Typicality bias may operate at both a broader distributional level and within lo
 
 - **Native reconstruction** — response produced by direct interrogation of a model without an intermediate application layer that can reuse, cache, filter, or orchestrate the output. Native reconstruction is the object measured when extracting the native machine thesaurus.
 
-- **Delivered reconstruction** — response actually served to an end user through a deployed application, assistant, chatbot, answer engine, or enterprise interface. Delivered reconstruction includes the effects of the model plus the effects of caching, orchestration, retrieval configuration, response reuse, and freshness policy.
+- **Delivered reconstruction** — response actually served to an end user through a deployed application, assistant, chatbot, or answer engine. Delivered reconstruction includes the effects of the model plus the effects of caching, orchestration, retrieval configuration, response reuse, and freshness policy.
 
 - **Native vs delivered machine thesaurus** — distinction between the conceptual vocabulary reconstructed by the model itself and the conceptual vocabulary served by a specific application surface. A clean native machine thesaurus can coexist with a distorted delivered machine thesaurus if the delivery layer reuses a stale, incomplete, or inaccurate reconstruction.
 
@@ -414,7 +414,7 @@ The operational pillars and the observed mechanisms are related, but they must n
 
 - **Reconstruction Fidelity™** — the operational framework through which SEMANTIKIA applies SIO to organizations in order to observe, evaluate, and improve reconstruction fidelity.
 
-- **Open web** — the setting in which a generative AI system answers a person from the public web, through its training data, through web retrieval at query time, or both. The reconstructed entity controls its own signal. It controls neither the system, nor the sources it mobilizes, nor the assembly of the response. The open web is the scope of SIO.
+- **Open web** — the setting in which a generative AI system answers a person from the public web, through its training data, through web retrieval at query time, or both. The reconstructed entity controls its own signal. It controls neither the system, nor the sources it mobilizes, nor the assembly of the response. The open web is the scope of SIO. Agents that act on the open web without answering a person are outside that scope and fall under the Governed Agentic Web (GAW).
 
 - **Closed environment** — the setting in which an operator selects the corpus, configures retrieval, and instructs the system: internal assistant, enterprise RAG, agent orchestration. Closed environments are outside the scope of SIO.
 
@@ -527,6 +527,8 @@ Version 1.4 adds:
 - the non-substitutable signal as the part of the surviving signal that no competing fragment could supply
 - the withdrawal of semantic mass, whose content — density, coherence, repetition — is carried by attractive density
 - *prominence* replacing *salience* in the definition of attractive density, so that salience designates only the property of a fragment
+- *fragmentary reconstruction* replacing *fragmentary autonomy* as the name of the mechanism in section 2, so that fragmentary autonomy designates only the governed quality of a passage
+- *enterprise interface* removed from the definition of delivered reconstruction, consistent with the scope
 
 Version 1.3 adds:
 

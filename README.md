@@ -60,6 +60,9 @@ Closed environments, where an operator selects the corpus and configures
 the system (internal assistant, enterprise RAG, agent orchestration),
 fall under a different framework.
 
+Agents that act on the open web without answering a person fall under
+the Governed Agentic Web (GAW).
+
 ---
 
 ## The three pillars
@@ -605,6 +608,7 @@ Version 1.4 adds:
 - **the non-substitutable signal** as the part of the surviving signal that no competing fragment could supply, and the position statement that follows from it  
 - *architecture déclarative* as the governed French form of *declarative orchestration*, aligned with the Semantic Codebook  
 - the withdrawal of *semantic mass*, whose content is carried by attractive density  
+- *fragmentary reconstruction* as the name of the mechanism previously called *fragmentary autonomy*, a term now reserved for the governed quality of a passage  
 
 Version 1.3 adds:
 

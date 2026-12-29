@@ -32,13 +32,15 @@ Applies to `README.md`, `concepts.md`, and `codebook.md`, which carry version 1.
 - French forms of the new terms in the README terminology table: *web ouvert*, *saillance sémantique*, *signal non substituable*.
 
 ### Defined
-- **Open web** — the setting in which a generative AI system answers a person from the public web, through its training data, through web retrieval at query time, or both. The reconstructed entity controls its own signal. It controls neither the system, nor the sources it mobilizes, nor the assembly of the response.
+- **Open web** — the setting in which a generative AI system answers a person from the public web, through its training data, through web retrieval at query time, or both. The reconstructed entity controls its own signal. It controls neither the system, nor the sources it mobilizes, nor the assembly of the response. Agents that act on the open web without answering a person fall under the Governed Agentic Web (GAW).
 - **Closed environment** — the setting in which an operator selects the corpus, configures retrieval, and instructs the system. Outside the scope of SIO.
 - **Semantic salience** — governable property of a fragment whose central idea is explicit, self-contained, and distinctive, independently of any query.
 - **Non-substitutable signal** — the part of the signal remaining after the transformations of the inference pipeline that no competing fragment could supply.
 
 ### Changed
 - **Attractive density** designates the capacity of a signal to acquire greater *prominence*, replacing *salience*. The word named an effect there; it now names only the property of a fragment.
+- **Fragmentary reconstruction** (French: *reconstruction fragmentaire*) replaces *fragmentary autonomy* as the name of the mechanism in `concepts.md`, section 2. *Fragmentary autonomy* designates only the governed quality of a passage that can be understood alone, as stated in the law of fragmentary autonomy.
+- **Delivered reconstruction** no longer lists *enterprise interface* among its surfaces, consistent with the scope.
 
 ### Removed
 - **Semantic mass** from `concepts.md`, section 9. Its content — density, coherence, repetition — is carried by attractive density.
@@ -47,6 +49,7 @@ Applies to `README.md`, `concepts.md`, and `codebook.md`, which carry version 1.
 - The scope was stated in the article series on March 26, 2026 and had not reached the repository. The framework described mechanisms without stating the setting in which the entity's only lever is its own signal.
 - The criterion is control, not access: in a closed environment the operator decides what enters the context window; on the open web the entity decides none of it.
 - Semantic salience separates what belongs to the construction of a fragment from what is decided when a query meets it. The entity acts on the first. It does not decide the second.
+- *Fragmentary autonomy* named two opposite things: a degradation of the signal and the quality that resists it. One term now carries one meaning.
 - Survival alone does not establish identity. A generic statement can pass through the pipeline intact without carrying anything of the entity, which is why the non-substitutable part is named separately.
 - The French form of declarative orchestration follows the SEMANTIKIA Codebook so that one object carries one French name across both surfaces.
 
