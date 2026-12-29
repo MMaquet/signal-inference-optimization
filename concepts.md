@@ -5,8 +5,8 @@
 [![License: CC BY-NC-ND 4.0](https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 
 **First public commit:** March 27, 2026  
-**Version:** 1.3  
-**Last updated:** October 31, 2026  
+**Version:** 1.4  
+**Last updated:** December 28, 2026  
 **Author:** Mélanie Maquet — SEMANTIKIA
 
 ---
@@ -129,7 +129,7 @@ A non-stabilized reconstruction does not constitute a level of reconstruction fi
 
 - **Probabilistic compression** — transformation of information into statistical representations with inherent loss. Operates as a filter that retains statistically dominant regularities and eliminates the rest, regardless of quality or intent.
 
-- **Fragmentary autonomy** — independent reconstruction of partial signals without global coherence guarantees. The fragment is the unit of meaning for LLMs; the document is the unit of meaning for humans.
+- **Fragmentary reconstruction** — independent reconstruction of partial signals without global coherence guarantees. The fragment is the unit of meaning for LLMs; the document is the unit of meaning for humans.
 
 - **Probabilistic reconstruction** — generation of meaning from compressed distributions rather than direct retrieval. Reconstruction is inference, not description. It produces the most probable version, not the most accurate version.
 
@@ -183,6 +183,8 @@ The following pipelines are analytical patterns used to describe recurrent trans
 
 - **Chunk competition** — analytical description of how retrieval and reranking stages in retrieval-augmented systems select a limited subset of candidate passages for a given query. Competition is local to the query and to the candidate set made available by the system; it does not constitute a global ranking of all content published within a sector.
 
+- **Semantic salience** — governable property of a fragment whose central idea is explicit, self-contained, and distinctive, independently of any query. It brings together the conceptual precision and the fragmentary autonomy of the fragment. Relevance is established between a fragment and a query; semantic salience belongs to the construction of the fragment. It may contribute to vectorial attractivity and to resistance to compression. It does not guarantee retrieval or retention.
+
 - **Vectorial attractivity** — relative likelihood that a fragment will be retrieved or retained within a local candidate set. It may be influenced by semantic coherence (stable terminology, predictable co-occurrences), fragmentary autonomy (fragment understandable in isolation), conceptual precision (explicit distinctive markers), lexical alignment, and resistance to compression (central concept early, clear hierarchy). These dimensions are governable properties of the signal; their individual causal contribution cannot be isolated from the retrieval and reranking configuration.
 
 Typicality bias may operate at both a broader distributional level and within local retrieval conditions. The two levels are not equally addressable. Shifting a sectoral prototype at the distributional level presupposes an accumulation of signal that few entities can reach. The governable properties of a fragment, by contrast, remain within reach of any entity that applies the discipline, whatever its size. SIO intervenes on those properties. It does not claim control over global model representations or third-party retrieval configurations.
@@ -195,7 +197,7 @@ Typicality bias may operate at both a broader distributional level and within lo
 
 - **Native reconstruction** — response produced by direct interrogation of a model without an intermediate application layer that can reuse, cache, filter, or orchestrate the output. Native reconstruction is the object measured when extracting the native machine thesaurus.
 
-- **Delivered reconstruction** — response actually served to an end user through a deployed application, assistant, chatbot, answer engine, or enterprise interface. Delivered reconstruction includes the effects of the model plus the effects of caching, orchestration, retrieval configuration, response reuse, and freshness policy.
+- **Delivered reconstruction** — response actually served to an end user through a deployed application, assistant, chatbot, or answer engine. Delivered reconstruction includes the effects of the model plus the effects of caching, orchestration, retrieval configuration, response reuse, and freshness policy.
 
 - **Native vs delivered machine thesaurus** — distinction between the conceptual vocabulary reconstructed by the model itself and the conceptual vocabulary served by a specific application surface. A clean native machine thesaurus can coexist with a distorted delivered machine thesaurus if the delivery layer reuses a stale, incomplete, or inaccurate reconstruction.
 
@@ -412,6 +414,10 @@ The operational pillars and the observed mechanisms are related, but they must n
 
 - **Reconstruction Fidelity™** — the operational framework through which SEMANTIKIA applies SIO to organizations in order to observe, evaluate, and improve reconstruction fidelity.
 
+- **Open web** — the setting in which a generative AI system answers a person from the public web, through its training data, through web retrieval at query time, or both. The reconstructed entity controls its own signal. It controls neither the system, nor the sources it mobilizes, nor the assembly of the response. The open web is the scope of SIO. Agents that act on the open web without answering a person are outside that scope and fall under the Governed Agentic Web (GAW).
+
+- **Closed environment** — the setting in which an operator selects the corpus, configures retrieval, and instructs the system: internal assistant, enterprise RAG, agent orchestration. Closed environments are outside the scope of SIO.
+
 - **Entity** — the subject of SIO analysis and intervention. An entity may be an organization, a brand, a person, a product, or a public entity whose informational signal is reconstructed by generative AI systems.
 
 - **Interpretive center of gravity** — the dominant cluster in the interpretive space. The source signal sufficiently dense and coherent to orient reconstructions toward a chosen version. This is what you build.
@@ -440,9 +446,9 @@ The operational pillars and the observed mechanisms are related, but they must n
 
 - **Canonical reference** — stable reference established through the Semantic Codebook. It formalizes the entity's intended meanings, canonical terms, admitted variants, obligatory associations, exclusions, attributions, relationships, and limits.
 
-- **Semantic mass** — weight of a concept determined by density, coherence, and repetition. Semantic mass contributes to the likelihood that a signal will remain available through probabilistic compression and reconstruction.
+- **Non-substitutable signal** — the part of the signal remaining after the transformations of the inference pipeline that no competing fragment could supply. It is narrower than the surviving signal as a whole: generic statements may also survive, but any source of the same category could have supplied them. SIO does not aim for more signal to survive. It aims for the surviving signal to be the entity's own.
 
-- **Attractive density** — relative capacity of a dense, coherent, repeated, and hierarchically structured signal to acquire greater salience under comparable reconstruction conditions. A dense endogenous corpus can in this way reduce the relative weight of uncontrolled exogenous signals in the reconstruction. Attractive density is inferred from observable changes in reconstruction patterns. It does not imply direct access to, or proof of, the internal vectorial mechanisms of a generative AI system. It contributes to the formation of the interpretive center of gravity, which is its observable result.
+- **Attractive density** — relative capacity of a dense, coherent, repeated, and hierarchically structured signal to acquire greater prominence under comparable reconstruction conditions. A dense endogenous corpus can in this way reduce the relative weight of uncontrolled exogenous signals in the reconstruction. Attractive density is inferred from observable changes in reconstruction patterns. It does not imply direct access to, or proof of, the internal vectorial mechanisms of a generative AI system. It contributes to the formation of the interpretive center of gravity, which is its observable result.
 
 - **Inferential governance** — the governance of the conditions under which an entity's informational signal is produced, declared, maintained, and evaluated for reconstruction by generative AI systems. Inferential governance acts on controllable signal conditions. It does not control model behavior or guarantee reconstruction outcomes. The posture it entails is explicit: correlation between signal intervention and reconstruction change is observable; causality is not provable. Influence under structural uncertainty, not control.
 
@@ -513,6 +519,16 @@ Signal survival through transformation is the standard.
 ## Status
 
 This repository establishes and versions the canonical conceptual foundation of SIO.
+
+Version 1.4 adds:
+
+- the open web as the scope of SIO, and the closed environment as the setting outside it, separated by what the entity controls
+- semantic salience as a governable property of a fragment, distinct from relevance, which is established between a fragment and a query
+- the non-substitutable signal as the part of the surviving signal that no competing fragment could supply
+- the withdrawal of semantic mass, whose content — density, coherence, repetition — is carried by attractive density
+- *prominence* replacing *salience* in the definition of attractive density, so that salience designates only the property of a fragment
+- *fragmentary reconstruction* replacing *fragmentary autonomy* as the name of the mechanism in section 2, so that fragmentary autonomy designates only the governed quality of a passage
+- *enterprise interface* removed from the definition of delivered reconstruction, consistent with the scope
 
 Version 1.3 adds:
 
@@ -601,6 +617,6 @@ This document is part of the Signal Inference Optimization (SIO) conceptual fram
 - [Article series](https://medium.com/@melaniemaquet)
 
 **First public commit:** March 27, 2026  
-**Version:** 1.3  
-**Last updated:** October 31, 2026  
+**Version:** 1.4  
+**Last updated:** December 28, 2026  
 **Author:** Mélanie Maquet — SEMANTIKIA

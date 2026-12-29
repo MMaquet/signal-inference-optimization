@@ -14,8 +14,8 @@ What they reconstruct becomes your identity.
 ---
 
 **First public commit:** March 27, 2026  
-**Version:** 1.3  
-**Last updated:** November 21, 2026  
+**Version:** 1.4  
+**Last updated:** December 28, 2026  
 **Author:** Mélanie Maquet — SEMANTIKIA
 
 ---
@@ -43,6 +43,25 @@ The name reads: optimization of the signal **for** inference —
 not optimization **of** inference itself.
 
 **SIO is the discipline of signal resilience through a destructive pipeline.**
+
+---
+
+## Scope
+
+SIO addresses the open web: generative AI systems that answer a person
+from the public web, through their training data, through web retrieval
+at query time, or both.
+
+In this setting, the reconstructed entity controls its own signal.
+It controls neither the system, nor the sources it mobilizes,
+nor the assembly of the response.
+
+Closed environments, where an operator selects the corpus and configures
+the system (internal assistant, enterprise RAG, agent orchestration),
+fall under a different framework.
+
+Agents that act on the open web without answering a person fall under
+the Governed Agentic Web (GAW).
 
 ---
 
@@ -238,6 +257,10 @@ the signal, the states being compared, and the gaps used for measurement.
 | **T0 / T1 / Tn** | **T0 / T1 / Tn** | Successive observation states |
 | **Référence déclarée** | **Canonical reference** | Stable anchor established through the Semantic Codebook |
 | **Entité** | **Entity** | Subject of the definition |
+| **Architecture déclarative** | **Declarative orchestration** | Machine-format infrastructure |
+| **Web ouvert** | **Open web** | Scope of SIO |
+| **Saillance sémantique** | **Semantic salience** | Property of a fragment |
+| **Signal non substituable** | **Non-substitutable signal** | What must survive the pipeline |
 
 ### Three descriptive states
 
@@ -300,6 +323,14 @@ reference. When those elements do not survive, they are absent from
 the reconstruction, whatever the corpus contains.
 
 SIO is the discipline of making signal survival intentional.
+
+Not everything that survives belongs to the entity. A generic statement can
+pass through the pipeline intact, and any competing source could have
+supplied it. What carries the entity is its **non-substitutable signal**:
+the part of the surviving signal that no competing fragment could supply.
+
+SIO does not aim for more signal to survive.  
+It aims for the surviving signal to be yours.
 
 ---
 
@@ -570,6 +601,15 @@ For diagnostics, Semantic Codebooks, inferential audits, and corrections:
 
 This repository establishes and versions the canonical conceptual foundation of SIO.
 
+Version 1.4 adds:
+
+- **the scope of SIO**: the open web, defined by what the entity controls and does not control, and distinguished from closed environments  
+- **semantic salience** as a governable property of a fragment, distinct from relevance, which is established between a fragment and a query  
+- **the non-substitutable signal** as the part of the surviving signal that no competing fragment could supply, and the position statement that follows from it  
+- *architecture déclarative* as the governed French form of *declarative orchestration*, aligned with the Semantic Codebook  
+- the withdrawal of *semantic mass*, whose content is carried by attractive density  
+- *fragmentary reconstruction* as the name of the mechanism previously called *fragmentary autonomy*, a term now reserved for the governed quality of a passage  
+
 Version 1.3 adds:
 
 - **inferential filling** as a second family of alteration, distinct from the five variance operations: it produces an assertion where the corpus is silent rather than transforming an existing signal. The branch was already admitted by the definition of inference drift — a signal that *acquires* meaning — and is now named  
@@ -624,8 +664,8 @@ founder of SEMANTIKIA.
 [linkedin.com/in/melaniemaquet](https://www.linkedin.com/in/melaniemaquet/)
 
 First public commit: March 27, 2026  
-Version: 1.3  
-Last updated: November 21, 2026
+Version: 1.4  
+Last updated: December 28, 2026
 
 ---
 
