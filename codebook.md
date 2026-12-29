@@ -6,8 +6,8 @@
 
 [![License: CC BY-NC-ND 4.0](https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 
-**Version:** 1.3  
-**Last updated:** October 31, 2026  
+**Version:** 1.4  
+**Last updated:** December 28, 2026  
 **Author:** Mélanie Maquet — SEMANTIKIA
 
 ---
@@ -551,6 +551,8 @@ It converts canonical terms and relationships into content capable of surviving 
 
 Declarative governance states the boundaries of interpretation through surfaces and files in machine-readable format — declarative signal files, structured data, thematic machine-readable resources. The infrastructure through which it is operationalized is designated *declarative orchestration*: orchestration designates the deployment and coordination of the declarative surfaces, while declarative governance designates the governed content, rules, attributions, and limits those surfaces carry.
 
+**Governed translation.** In French-language SEMANTIKIA surfaces and in the French Codebook, declarative orchestration is designated *architecture déclarative*. The two forms designate the same object. Neither may be replaced by an ungoverned equivalent.
+
 These surfaces must reflect the canonical reference. They must preserve:
 
 - the same canonical terms;
@@ -767,6 +769,10 @@ It preserves the structures that expression must not dissolve.
 ## Status
 
 This document defines the Semantic Codebook as a governance instrument within the Signal Inference Optimization conceptual framework.
+
+Version 1.4 adds:
+
+- the governed translation of *declarative orchestration* and *architecture déclarative*.
 
 Version 1.3 adds:
 

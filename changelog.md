@@ -4,7 +4,7 @@
 
 [![License: CC BY-NC-ND 4.0](https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 
-**Last updated:** October 31, 2026  
+**Last updated:** December 28, 2026  
 **Author:** Mélanie Maquet — SEMANTIKIA
 
 ---
@@ -14,6 +14,41 @@
 All notable changes to the Signal Inference Optimization (SIO) conceptual framework are documented in this file.
 
 This framework follows a deliberate publication cadence — foundational concepts established first, technical operationalization deployed progressively, field validation conducted before public claims.
+
+---
+
+## 2026-12-28
+
+### Version 1.4 — scope, semantic salience, and governed translation
+
+Applies to `README.md`, `concepts.md`, and `codebook.md`, which carry version 1.4 and the same date. `corrections.md` and `declarative-hub.md` are unchanged and remain at version 1.3. `technical-foundations.md` is unchanged and remains unversioned.
+
+### Added
+- **A Scope section in `README.md`**, stating that SIO addresses the open web.
+- **Open web** and **closed environment** as core concepts in `concepts.md`, section 9.
+- **Semantic salience** in `concepts.md`, section 2, before vectorial attractivity.
+- **Non-substitutable signal** in `concepts.md`, section 9, and in the Signal survival section of `README.md`, with the position statement that closes it.
+- **Governed translation** of *declarative orchestration* and *architecture déclarative*, inscribed in `codebook.md` and in the README terminology table.
+- French forms of the new terms in the README terminology table: *web ouvert*, *saillance sémantique*, *signal non substituable*.
+
+### Defined
+- **Open web** — the setting in which a generative AI system answers a person from the public web, through its training data, through web retrieval at query time, or both. The reconstructed entity controls its own signal. It controls neither the system, nor the sources it mobilizes, nor the assembly of the response.
+- **Closed environment** — the setting in which an operator selects the corpus, configures retrieval, and instructs the system. Outside the scope of SIO.
+- **Semantic salience** — governable property of a fragment whose central idea is explicit, self-contained, and distinctive, independently of any query.
+- **Non-substitutable signal** — the part of the signal remaining after the transformations of the inference pipeline that no competing fragment could supply.
+
+### Changed
+- **Attractive density** designates the capacity of a signal to acquire greater *prominence*, replacing *salience*. The word named an effect there; it now names only the property of a fragment.
+
+### Removed
+- **Semantic mass** from `concepts.md`, section 9. Its content — density, coherence, repetition — is carried by attractive density.
+
+### Rationale
+- The scope was stated in the article series on March 26, 2026 and had not reached the repository. The framework described mechanisms without stating the setting in which the entity's only lever is its own signal.
+- The criterion is control, not access: in a closed environment the operator decides what enters the context window; on the open web the entity decides none of it.
+- Semantic salience separates what belongs to the construction of a fragment from what is decided when a query meets it. The entity acts on the first. It does not decide the second.
+- Survival alone does not establish identity. A generic statement can pass through the pipeline intact without carrying anything of the entity, which is why the non-substitutable part is named separately.
+- The French form of declarative orchestration follows the SEMANTIKIA Codebook so that one object carries one French name across both surfaces.
 
 ---
 
